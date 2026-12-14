@@ -4,7 +4,9 @@ hr { border: 0; border-top: 1px solid #333; border-bottom: 1px solid #ddd; }
 nav { padding-top: clamp(1.6rem, 5vw, 3.1rem); }
 nav ul { list-style: none; padding: 0; margin: 0; }
 nav li { margin: .25rem 0; }
-nav a { display: inline-block; padding: .22em .45em; font-size: clamp(2.5rem, 7vw, 3rem); line-height: 1.08; }
+nav a { display: inline-block; box-sizing: border-box; max-width: 100%; padding: .22em .35em; font-size: clamp(1.5rem, 6.5vw, 3rem); line-height: 1.08; text-align: center; }
+nav li { text-align: center; }
+nav a[href="/music/"] { font-size: clamp(1.5rem, 5.5vw, 2.5rem); }
 a, a:visited, a:hover, a:active, a:focus-visible { color: #FF0000; }
 a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
 .back { margin: 2.5rem auto 3rem; font-size: 1.35rem; }
